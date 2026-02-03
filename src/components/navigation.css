@@ -1,0 +1,28 @@
+.navigation-container1 {
+  display: contents;
+}
+ 
+.navigation-thq-navigation-cart-badge-elm {
+  top: -4px;
+  color: var(--color-on-accent);
+  right: -4px;
+  border: 2px solid var(--color-surface);
+  height: 18px;
+  display: flex;
+  position: absolute;
+  font-size: 10px;
+  min-width: 18px;
+  align-items: center;
+  font-weight: 700;
+  border-radius: var(--border-radius-full);
+  justify-content: center;
+  background-color: var(--color-accent);
+}
+ 
+.navigation-container2 {
+  display: none;
+}
+ 
+.navigation-container3 {
+  display: contents;
+}

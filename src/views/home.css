@@ -1,0 +1,110 @@
+.home-container1 {
+  width: 100%;
+  display: block;
+  min-height: 100vh;
+}
+ 
+.home-image1 {
+  width: 524px;
+  height: 545px;
+  object-fit: cover;
+}
+ 
+.home-image2 {
+  width: 390px;
+  height: 383px;
+  object-fit: cover;
+}
+ 
+.home-image3 {
+  width: 383px;
+  height: 381px;
+  object-fit: cover;
+}
+ 
+.home-thq-gallery-lifestyleitem-elm2 {
+  border: 2px dashed rgba(120, 120, 120, 0.4);
+}
+ 
+.home-image4 {
+  width: 384px;
+  height: 387px;
+  object-fit: cover;
+}
+ 
+.home-image5 {
+  width: 200px;
+  object-fit: cover;
+}
+ 
+.home-image6 {
+  width: 402px;
+  height: 390px;
+  object-fit: cover;
+}
+ 
+.home-image7 {
+  width: 385px;
+  height: 382px;
+  object-fit: cover;
+}
+ 
+.home-thq-gallery-lifestyleitem-elm4 {
+  border: 2px dashed rgba(120, 120, 120, 0.4);
+}
+ 
+.home-thq-gallery-lifestyleitem-elm5 {
+  border: 2px dashed rgba(120, 120, 120, 0.4);
+}
+ 
+.home-thq-gallery-lifestyleitem-elm6 {
+  border: 2px dashed rgba(120, 120, 120, 0.4);
+}
+ 
+.home-container2 {
+  display: none;
+}
+ 
+.home-container3 {
+  display: contents;
+}
+ 
+.home-container4 {
+  display: none;
+}
+ 
+.home-container5 {
+  display: contents;
+}
+ 
+.home-container6 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.home-icon75 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.home-text19 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
